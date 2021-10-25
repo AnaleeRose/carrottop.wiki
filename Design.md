@@ -13,3 +13,5 @@ Fonts
 <br>
 <br>Inspo
 <br> https://i.pinimg.com/564x/50/46/c5/5046c587c7578e5c4c396eb0945025e9.jpg
+<br> like the idea of a hero image and then the about us below it:https://www.pinterest.com/pin/615445105333102898/
+<br> like how this has a "about the company" and an "about the person" section: https://www.pinterest.com/pin/15551561204818600/
