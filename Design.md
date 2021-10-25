@@ -1,6 +1,6 @@
-Fonts
-Primary: Gagalin
-Secondary: Roboto
+Fonts<br>
+Primary: Gagalin<br>
+Secondary: Roboto<br>
 
-Colors
-https://coolors.co/ffac33-457b1c-cff27e-523a34-1a1f16
+Colors<br>
+https://coolors.co/ffac33-457b1c-cff27e-523a34-1a1f16<br>
