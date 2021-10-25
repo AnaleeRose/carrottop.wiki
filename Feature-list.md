@@ -1,0 +1,4 @@
+- about us
+- social media links
+- game list w/ descriptions and/or images 
+- poll on next story?
