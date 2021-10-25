@@ -4,14 +4,13 @@
 ## social media links:
 
 
-
 ## game list w/ descriptions and/or images 
-game 1
-game 1 link
-game_1_thumbnail_name.png
+<br>game 1 
+<br>game 1 link
+<br>game_1_thumbnail_name.png
 
 ## poll on next story
-question:
-option 1:
-option 2: 
-option 3:
+<br>question:
+<br>option 1:
+<br>option 2: 
+<br>option 3:
